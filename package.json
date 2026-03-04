@@ -1,0 +1,28 @@
+{
+  "name": "bna-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "bna-ui monorepo — CLI, Expo test app, and documentation",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "dev:expo": "turbo run dev --filter=@bna-ui/expo",
+    "dev:docs": "turbo run dev --filter=@bna-ui/docs",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean",
+    "cli:build": "turbo run build --filter=@bna-ui/cli",
+    "cli:dev": "turbo run dev --filter=@bna-ui/cli",
+    "release": "turbo run build --filter=@bna-ui/cli && changeset publish"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "@changesets/cli": "^2.27.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

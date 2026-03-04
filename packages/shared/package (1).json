@@ -1,0 +1,14 @@
+{
+  "name": "@bna-ui/shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared templates, demo variants, hooks, theme, registry definitions, and MDX docs for bna-ui",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "clean": "echo 'nothing to clean'"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

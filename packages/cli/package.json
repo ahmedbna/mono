@@ -1,0 +1,39 @@
+{
+  "name": "bna-ui",
+  "version": "1.0.0",
+  "description": "A CLI for adding bna-ui components to your React Native / Expo project",
+  "keywords": [
+    "react-native",
+    "expo",
+    "ui",
+    "components",
+    "cli",
+    "shadcn"
+  ],
+  "homepage": "https://bna-ui.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahmedbna/bna-ui"
+  },
+  "license": "MIT",
+  "main": "dist/index.js",
+  "bin": {
+    "bna-ui": "bin/bna-ui.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsc --project tsconfig.json --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
